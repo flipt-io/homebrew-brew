@@ -5,13 +5,13 @@
 class Flipt < Formula
   desc "Enterprise-ready, GitOps enabled, CloudNative feature management solution"
   homepage "https://flipt.io"
-  version "1.62.1"
+  version "1.62.2"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_darwin_x86_64.tar.gz"
-      sha256 "2921646bd08242d9d759ad53da40b8b18937ecd0860d959b839040d44a4440f2"
+      url "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_darwin_x86_64.tar.gz"
+      sha256 "c7a5c3d10eac4fc1bdf680b553f67827038ad3b5ea372ff0d05c7456ecfd58ff"
 
       define_method(:install) do
         bin.install "flipt"
@@ -22,8 +22,8 @@ class Flipt < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_darwin_arm64.tar.gz"
-      sha256 "eb4a717d41ed31a9cca065f39dd1e686147a80b6e10f86cba3186f8c082113f0"
+      url "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_darwin_arm64.tar.gz"
+      sha256 "9d98068c9924e700fbbd90233e14f349acba96a2d85def6f179e589e5e18e75d"
 
       define_method(:install) do
         bin.install "flipt"
@@ -37,8 +37,8 @@ class Flipt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_x86_64.tar.gz"
-      sha256 "9db863eacf2b7f15bec3b71d724bbf193e130f79477767d10b84b9ea75d0cf65"
+      url "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_linux_x86_64.tar.gz"
+      sha256 "d86c8e62271244fc959fafdd109641edabfeb0005f5bc4ecef8518d5798c3346"
       define_method(:install) do
         bin.install "flipt"
         output = Utils.popen_read("SHELL=bash #{bin}/flipt completion bash")
@@ -48,8 +48,8 @@ class Flipt < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/flipt-io/flipt/releases/download/v1.62.1/flipt_linux_arm64.tar.gz"
-      sha256 "abca9efc9eef547b49dcf48fd9bf6b700ccb641ff2c151ec34cc141dd2a27998"
+      url "https://github.com/flipt-io/flipt/releases/download/v1.62.2/flipt_linux_arm64.tar.gz"
+      sha256 "2f7db0ddd67576704c464d45f6f7c46b93831452f0c0dfe12c85d8c408dd12bd"
       define_method(:install) do
         bin.install "flipt"
         output = Utils.popen_read("SHELL=bash #{bin}/flipt completion bash")
